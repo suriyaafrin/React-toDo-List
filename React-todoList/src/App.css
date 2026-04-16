@@ -1,0 +1,83 @@
+/* Center everything */
+
+.container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border: 30px solid purple;
+  width: 60%;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: rgba(50, 15, 83, 0.718);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+ 
+  margin: 50px auto; 
+}
+.inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+h1{
+  color: white;
+}
+
+/* Input box */
+input {
+  padding: 10px;
+  height: 30px;
+  width: 200px;
+  margin-right: 10px;
+  background-color: rgb(9, 135, 184);
+  border: none;
+  border-radius: 10px;
+}
+
+/* Button */
+button {
+  padding: 10px 15px;
+  background-color: rgb(178, 178, 5);
+  color: white;
+  border: none;
+  cursor: pointer;
+  height: 50px;
+  width: 70px;
+  border-radius: 10px;
+}
+
+/* List items */
+/* DELETE this block — it conflicts with .todo-item */
+p {
+  background-color: hotpink;
+  margin: 10px auto;
+  padding: 10px;
+  width: 220px;
+  border-radius: 5px;
+  text-align: start;
+  color: white;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between; /* pushes icon to right */
+  align-items: center;
+  background: hotpink;
+  padding: 10px;
+  width: 250px;
+  margin: 10px auto;
+  border-radius: 5px;
+}
+
+.todo-item span {
+  cursor: pointer;
+}
+.todo-list {
+  overflow-y: auto;
+  flex: 1;          /* takes up remaining vertical space in .inner */
+  width: 100%;
+}
